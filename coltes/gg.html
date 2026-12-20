@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATELIER — Storefront</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Authentication Gate -->
+  <section id="authGate" class="auth-gate" aria-label="Authentication">
+    <div class="auth-card">
+      <div class="auth-brand">ATELIER</div>
+      <p class="auth-subtitle">Sign in to access the curated storefront.</p>
+      <form id="loginForm" class="auth-form" novalidate>
+        <div class="field">
+          <label for="usernameInput">Username</label>
+          <input id="usernameInput" name="username" type="text" autocomplete="username" placeholder="admin" required />
+        </div>
+        <div class="field">
+          <label for="passwordInput">Password</label>
+          <div class="password-wrap">
+            <input id="passwordInput" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required />
+            <button type="button" id="togglePasswordBtn" class="ghost-btn" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <p id="authError" class="auth-error" role="alert" aria-live="polite"></p>
+        <button type="submit" class="primary-btn full-width">Enter Storefront</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Storefront App -->
+  <div id="appShell" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button type="button" id="brandBtn" class="brand-btn">ATELIER</button>
+        <nav id="categoryNav" class="category-nav" aria-label="Categories"></nav>
+        <div class="header-actions">
+          <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="Toggle theme">Light</button>
+          <button type="button" id="logoutBtn" class="ghost-btn">Logout</button>
+          <button type="button" id="cartToggleBtn" class="cart-btn" aria-label="Open shopping cart">
+            <img src="images.png" alt="Cart" class="cart-icon" />
+            <span id="cartCountBadge" class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- Home View -->
+      <section id="homeView" class="view">
+        <div id="heroBanner" class="hero">
+          <div class="hero-overlay">
+            <span class="hero-eyebrow">Season Archive</span>
+            <h1>Modern Classics in Motion.</h1>
+            <p>Discover timeless pieces reimagined for the modern era.</p>
+            <a href="#catalogGrid" class="primary-btn">Browse Categories</a>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h2>Categories</h2>
+          <span id="catalogStatus" class="muted">Loading catalog…</span>
+        </div>
+        <div id="catalogGrid" class="catalog-grid"></div>
+      </section>
+
+      <!-- Category Detail View -->
+      <section id="detailView" class="view hidden" aria-live="polite">
+        <button type="button" id="backToHomeBtn" class="ghost-btn back-btn">← Back to All Categories</button>
+        <div id="detailCard" class="detail-card"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Cart Backdrop & Slide-Over Drawer -->
+  <div id="cartBackdrop" class="cart-backdrop hidden"></div>
+  <aside id="cartDrawer" class="cart-drawer hidden" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h2>Shopping Cart</h2>
+      <button type="button" id="closeCartBtn" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <p id="cartFeedback" class="cart-feedback" role="status" aria-live="polite"></p>
+    <div id="cartItems" class="cart-items"></div>
+    <div id="categoryBreakdown" class="category-breakdown"></div>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" id="clearCartBtn" class="ghost-btn">Clear Cart</button>
+        <button type="button" id="checkoutBtn" class="primary-btn">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

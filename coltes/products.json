@@ -1,0 +1,87 @@
+{
+  "categories": [
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "price": 40,
+      "limit": 10,
+      "description": "Heavyweight brushed cotton hoodies engineered for structured drape and all-day warmth.",
+      "variants": [
+        { "name": "Obsidian Black", "hex": "#18181b", "image": "hoodies(1).jpeg" },
+        { "name": "Heather Grey", "hex": "#9ca3af", "image": "hoodies(2).jpeg" },
+        { "name": "Midnight Navy", "hex": "#1e293b", "image": "hoodies(3).jpeg" },
+        { "name": "Oatmeal Sand", "hex": "#e2d7c5", "image": "hoodesi(4).jpeg" },
+        { "name": "Oxblood Burgundy", "hex": "#581c24", "image": "hoodesi(5).jpeg" }
+      ]
+    },
+    {
+      "id": "t-shirts",
+      "name": "T-Shirts",
+      "price": 32,
+      "limit": 10,
+      "description": "Relaxed crewneck sets and jersey essentials crafted for clean everyday layering.",
+      "variants": [
+        { "name": "Chalk Cream", "hex": "#f3efe6", "image": "Gemini_Generated_Image_c17f5e51619c95c3 (4).jpeg" },
+        { "name": "Forest Olive", "hex": "#5c6148", "image": "Gemini_Generated_Image_c17f5e51619c95c3 (3).jpeg" },
+        { "name": "Deep Navy", "hex": "#283244", "image": "Gemini_Generated_Image_c17f5e51619c95c3 (2).jpeg" },
+        { "name": "Terracotta Clay", "hex": "#a4664a", "image": "Gemini_Generated_Image_c17f5e51619c95c3 (1).jpeg" },
+        { "name": "Charcoal Slate", "hex": "#4b4e52", "image": "Gemini_Generated_Image_c17f5e51619c95c3.jpeg" }
+      ]
+    },
+    {
+      "id": "women-clothes",
+      "name": "Women Clothes",
+      "price": 60,
+      "limit": 10,
+      "description": "Tailored silhouettes and minimalist midi dresses designed for effortless movement.",
+      "variants": [
+        { "name": "Carbon Black", "hex": "#1c1d1f", "image": "Gemini_Generated_Image_c3753c62b673298b (3).jpeg" },
+        { "name": "Linen Beige", "hex": "#dfd4c3", "image": "Gemini_Generated_Image_c3753c62b673298b (2).jpeg" },
+        { "name": "Wine Berry", "hex": "#692831", "image": "Gemini_Generated_Image_c3753c62b673298b (1).jpeg" },
+        { "name": "Moss Olive", "hex": "#4e5441", "image": "Gemini_Generated_Image_c3753c62b673298b.jpeg" }
+      ]
+    },
+    {
+      "id": "men-clothes",
+      "name": "Men Clothes",
+      "price": 40,
+      "limit": 10,
+      "description": "Architectural crewnecks with reinforced collars and durable rib-knit trims.",
+      "variants": [
+        { "name": "Jet Black", "hex": "#161719", "image": "Gemini_Generated_Image_18181e5cbf6095b7 (4).jpeg" },
+        { "name": "Ash Grey", "hex": "#b0b3b8", "image": "Gemini_Generated_Image_18181e5cbf6095b7 (3).jpeg" },
+        { "name": "Slate Navy", "hex": "#253042", "image": "Gemini_Generated_Image_18181e5cbf6095b7 (2).jpeg" },
+        { "name": "Field Olive", "hex": "#4d553e", "image": "Gemini_Generated_Image_18181e5cbf6095b7 (1).jpeg" },
+        { "name": "Crimson Wine", "hex": "#6e232c", "image": "Gemini_Generated_Image_18181e5cbf6095b7.jpeg" }
+      ]
+    },
+    {
+      "id": "kids-clothes",
+      "name": "Kids Clothes",
+      "price": 12,
+      "limit": 10,
+      "description": "Soft waffle-knit matching sets built for playground comfort and easy care.",
+      "variants": [
+        { "name": "Sage Green", "hex": "#7b8c7c", "image": "Gemini_Generated_Image_a40eda64ad53069d (5).jpeg" },
+        { "name": "Dusty Rose", "hex": "#d4a59a", "image": "Gemini_Generated_Image_a40eda64ad53069d (4).jpeg" },
+        { "name": "Warm Ochre", "hex": "#c89d66", "image": "Gemini_Generated_Image_a40eda64ad53069d (2).jpeg" },
+        { "name": "Steel Blue", "hex": "#778da0", "image": "Gemini_Generated_Image_a40eda64ad53069d (1).jpeg" },
+        { "name": "Roasted Sienna", "hex": "#a86f5b", "image": "Gemini_Generated_Image_a40eda64ad53069d.jpeg" }
+      ]
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "price": 15,
+      "limit": 10,
+      "description": "Low-top leather and suede court sneakers finished with vulcanized rubber soles.",
+      "variants": [
+        { "name": "Cloud White", "hex": "#f1f1ef", "image": "Gemini_Generated_Image_ad7965fb5f887822 (4).jpeg" },
+        { "name": "Olive Suede", "hex": "#7c8067", "image": "Gemini_Generated_Image_ad7965fb5f887822 (3).jpeg" },
+        { "name": "Navy Leather", "hex": "#2a364b", "image": "Gemini_Generated_Image_ad7965fb5f887822 (2).jpeg" },
+        { "name": "Cognac Tan", "hex": "#a8643c", "image": "Gemini_Generated_Image_ad7965fb5f887822 (1).jpeg" },
+        { "name": "Graphite Grey", "hex": "#5a5e63", "image": "Gemini_Generated_Image_ad7965fb5f887822.jpeg" }
+      ]
+    }
+  ]
+}
